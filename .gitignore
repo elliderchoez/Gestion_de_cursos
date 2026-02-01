@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# OS
+*.log
+.DS_Store
+
+# Build
+dist/
+build/
+.expo/
+web-build/
+
+# IDE specific
+.fleet/
+.nova/
+*.orig
+
+# Testing
+.phpunit.result.cache
+
+# Storage
+storage/logs/*
+storage/pail
+bootstrap/cache/*
+
+# Other
+.env.backup
+.env.production
