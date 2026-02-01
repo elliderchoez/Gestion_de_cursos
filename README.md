@@ -17,13 +17,7 @@ Control de acceso con roles
 Autenticación con tokens JWT  
 Generación de reportes en PDF y Excel
 
-## Instalación Rápida
 
-1. Clona este repositorio
-2. Sigue la [Guía de Instalación](./GUIA_INSTALACION.md) paso a paso
-3. Configura las variables de entorno
-4. Ejecuta las migraciones de base de datos
-5. Inicia el backend y frontend
 
 ## Estructura del Proyecto
 
@@ -38,6 +32,7 @@ GestionCursos/
 ## Testing - Después del Clonado
 
 
+
 ### Cambiar la ip red para que se pueda emular con Expo Go
 
 1. En el archivo api.ts cambiar la ip con la ip de tu red por ejemplo:
@@ -50,6 +45,18 @@ export const api = axios.create({
 
 ### Backend (Laravel)
 
+1. Renombrar .env.example a .env
+Cambiar la configuración de la base de datos en el archivo .env para usar PostgreSQL en lugar de SQLite
+Debería cambiar estas líneas:
+
+DB_CONNECTION=postgres
+DB_HOST=127.0.0.1
+DB_PORT=5432
+DB_DATABASE=gestion_cursos
+DB_USERNAME=postgres
+DB_PASSWORD=tu_contraseña
+
+
 1. Instalar dependencias del proyecto
    ```
     cd .\backend-cursos\
@@ -59,6 +66,18 @@ export const api = axios.create({
 2. Configurar el archivo de entorno
    ```
    cp .env.example .env
+   ```
+   Edita el archivo `.env` y cambia estas líneas:
+   ```
+   DB_CONNECTION=postgres
+   DB_HOST=127.0.0.1
+   DB_PORT=5432
+   DB_DATABASE=gestion_cursos
+   DB_USERNAME=postgres
+   DB_PASSWORD=tu_contraseña
+   ```
+   Luego ejecuta:
+   ```
    php artisan key:generate
    ```
 
